@@ -5,16 +5,16 @@
 	},
 	"dependencies": {
 		"@astral-sh/ruff-wasm-web": "^0.17.6",
-		"prettier": "^3.10.1",
+		"prettier": "^3.10.2",
 		"prettier-plugin-java": "^2.12.0"
 	},
 	"description": "",
 	"devDependencies": {
 		"@lusc/eslint-config": "^22.0.0",
 		"@lusc/tsconfig": "^8.0.0",
-		"@types/node": "^26.6.6",
+		"@types/node": "^26.6.11",
 		"esbuild": "^0.28.2",
-		"eslint": "^10.15.0",
+		"eslint": "^10.16.0",
 		"typescript": "^7.0.2"
 	},
 	"type": "module",
@@ -32,9 +32,9 @@
 		"serve": "python -m http.server -d dist -b 127.0.0.1 3000"
 	},
 	"engines": {
-		"node": "^26.13.1"
+		"node": "^26.15.0"
 	},
 	"sideEffects": false,
 	"version": "1.0.0",
-	"packageManager": "pnpm@12.21.0+sha512.66fd8278ee28935ce951792d34367ff3af5c432a2756445823029533835b8da529bbe0be5130afd56ed0713fb8789e47bad82d93bd5ae2fe54b15562d6276ef0"
+	"packageManager": "pnpm@12.28.0+sha512.1dbe73bc3b975a92803cb58b5e65e761ac22e60990e6bc5b5d89b73df616eec74aaee5f83290ddd628fec2988fe869fbfb88117f68a2c86c5d125bdab7321369"
 }
